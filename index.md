@@ -27,6 +27,8 @@ Vaše omiljene stanice, podešavanja jezika, teme, ekvilajzera, alarmi, zakazana
 
 - Kada pokrenete radio-stanicu, vaš uređaj se direktno povezuje sa javnim serverom izabranog radio-emitera kako bi preuzeo audio-strim (i eventualni logotip stanice). Radio-emiteri su nezavisne treće strane i primenjuju sopstvene politike privatnosti.
 - Aplikacija pristupa zvaničnom GitHub repozitorijumu projekta isključivo radi provere dostupnosti osveženog kataloga stanica i verzija aplikacije.
+- Prilikom osvežavanja kataloga stanica aplikacija može pristupiti i javnom otvorenom servisu Radio Browser (`radio-browser.info`), bez slanja ličnih podataka korisnika.
+- Radi provere da li uređaj ima aktivnu internet konekciju, aplikacija može izvršiti standardnu tehničku proveru dostupnosti mreže (`connectivitycheck.gstatic.com/generate_204`), bez slanja ličnih podataka.
 - Ako dobrovoljno upotrebite opciju za predlaganje nove stanice ili prijavu problema sa stanicom, šalju se samo informacije o stanici koje ste sami uneli.
 
 ## 5. Dozvole aplikacije
@@ -67,6 +69,8 @@ Your favorite stations, language preference, theme, equalizer settings, radio al
 
 - When you play or record a radio station, your device connects directly to the public audio stream server of that broadcaster (and optionally loads the station's public logo). Broadcasters are independent third parties governed by their own privacy policies.
 - The app connects to the official GitHub repository only to check for updated station catalogs and app version information.
+- When refreshing the station catalog, the app may also query the public open Radio Browser directory (`radio-browser.info`) without sending any personal user data.
+- To verify active internet reachability, the app may perform a standard technical connectivity check (`connectivitycheck.gstatic.com/generate_204`) without sending any personal data.
 - If you voluntarily submit a new radio station or report a broken stream, only the station details you manually enter are submitted.
 
 ## 5. Permissions
